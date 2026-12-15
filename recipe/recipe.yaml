@@ -1,5 +1,5 @@
 context:
-  version: "0.2.0"
+  version: "0.3.0"
 
 package:
   name: nokap
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/posit-dev/nokap/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 55405e85f36166273f656e18ffe2c449474f744993e6a3e721aa673d768bfd77
+  sha256: 3c8c2c4fe0c43306732d5a0d64b2e5a566b672327d464bc50d28d2f30dcfef31
 
 build:
   noarch: python
